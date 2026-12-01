@@ -1,0 +1,11 @@
+{
+  "name": "pul-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pul functional requirements documentation",
+  "dependencies": {
+    "highlight.js": "^11.12.0",
+    "markdown-it": "^15.0.2",
+    "mermaid": "^12.2.0"
+  }
+}
